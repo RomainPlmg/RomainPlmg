@@ -26,5 +26,4 @@ Here's a bit more about me:"
 Feel free to explore my repositories and reach out if you have any questions or advice!
 Peace!✌️
 
-![Romain's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=RomainPlmg&show_icons=true&theme=radical)  
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=RomainPlmg&theme=radical)
